@@ -79,15 +79,14 @@ LOC_LABEL = {
 EXCLUDE_LOCS = {2175245, 2230615, 2256173,   # factory, central kitchen, warehouse
                 2164014}                     # GHRUH B03 — deprecated branch
 
-# Roster as of 08-11-2026 (NAIF's branches → omar; omar's B04/B39 → Adnan; QB03 → Islam)
+# Roster as of 06-12-2026 (December: Ali Esmail's branches -> Adnan / Islam)
 AM_ROSTER = {
-    "Adnan":              ["B21", "B17", "B15", "QB07", "B30", "B19", "B04", "B39"],
-    "ALI ESMAIL":         ["QB04", "B13", "B01", "TW01", "QB09"],
+    "Adnan":              ["B21", "B17", "B15", "QB07", "B30", "B19", "B04", "B39", "B01", "TW01"],
     "omar":               ["B18", "B16", "B12", "B07", "B06"],
     "ALLAM":              ["B26", "B32", "B22", "B37"],
-    "Islam":              ["B35", "B34", "B14", "B11", "B31", "QB02", "QB03"],
+    "Islam":              ["QB04", "B13", "QB09", "B35", "B34", "B14", "B11", "B31", "QB02", "QB03"],
     "Meqdad Ali":         ["QB05", "B02", "B27", "QB06", "B05"],
-    "Naresh Joshe":       ["QB01", "B09", "B10", "B08", "QB08"],
+    "Naresh Joshe":       ["B09", "B10", "B08", "QB08", "QB01"],
     "abdullah al ghanmi": ["LB01", "LB02"],
     "Salah Aldeen":       ["B23", "B25"],
     "suhail":             ["B38", "B40", "B41", "B42"],

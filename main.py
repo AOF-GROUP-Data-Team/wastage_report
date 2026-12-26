@@ -68,7 +68,7 @@ LOC_LABEL = {
     2197297: "NSRUH B04", 2197298: "TKRUH B18", 2197299: "LBRUH B07", 2199002: "RWAHS B25",
     2199835: "HAJED B26", 2203271: "SARUH B27", 2210205: "MAJED B28", 2211854: "QARUH B30",
     2235670: "ANRUH B31", 2239240: "FYJED B32", 2242934: "HIRJED B33", 2243963: "URRUH B34",
-    2250799: "IRRUH B35", 2257790: "SHWMAK B37", 2258220: "PSJED B36", 2260889: "UHDMM B38",
+    2250799: "IRRUH B35", 2257790: "SHWMAK B37", 2286036: "JNMAK B43", 2258220: "PSJED B36", 2260889: "UHDMM B38",
     2263062: "HSRUH B39", 2281339: "MZDMM B40", 2283017: "AQKBR B41", 2283896: "KFJUB B42",
     2169459: "Lubda Alaqeq LB01", 2222802: "Lubda Alkhaleej LB02",
     2232755: "Garatis QB01", 2235805: "Garatis QB02", 2254072: "Garatis QB03",
@@ -81,16 +81,16 @@ EXCLUDE_LOCS = {2175245, 2230615, 2256173,   # factory, central kitchen, warehou
 
 # Roster as of 06-12-2026 (December: Ali Esmail's branches -> Adnan / Islam)
 AM_ROSTER = {
-    "Adnan":              ["B21", "B17", "B15", "QB07", "B30", "B19", "B04", "B39", "B01", "TW01"],
-    "omar":               ["B18", "B16", "B12", "B07", "B06"],
-    "ALLAM":              ["B26", "B32", "B22", "B37"],
-    "Islam":              ["QB04", "B13", "QB09", "B35", "B34", "B14", "B11", "B31", "QB02", "QB03"],
-    "Meqdad Ali":         ["QB05", "B02", "B27", "QB06", "B05"],
-    "Naresh Joshe":       ["B09", "B10", "B08", "QB08", "QB01"],
+    "Adnan":              ["B38", "B40", "B41", "B42", "TW01"],
+    "omar":               ["B18", "B16", "B12", "B07", "B06", "B17", "B21"],
+    "ALLAM":              ["B26", "B32", "B22", "B37", "B43"],
+    "Islam":              ["QB04", "B13", "QB09", "B35", "B34", "B14", "B11", "B31", "QB02", "B01"],
+    "Meqdad Ali":         ["QB05", "QB06", "B02", "B27", "B05", "B04", "B39"],
+    "Naresh Joshe":       ["QB01", "B09", "B10", "B08", "QB08"],
     "abdullah al ghanmi": ["LB01", "LB02"],
     "Salah Aldeen":       ["B23", "B25"],
-    "suhail":             ["B38", "B40", "B41", "B42"],
     "Sujan":              ["B28", "B24", "B33", "B36"],
+    "Anwar":              ["B30", "B19", "B15", "QB07", "QB03"],
 }
 AM_BY_CODE = {code: am for am, codes in AM_ROSTER.items() for code in codes}
 UNASSIGNED = "غير محدد"
